@@ -1,3 +1,10 @@
 https://github.com/apache/nifi-site
 
-Is NiFi a push model only?  How would that impact us?
+Questions:
+1. Is NiFi a push model only?  How would that impact us?
+
+2. The other big question that needs to be addressed is if our data sources
+have the capability to push data changes through nifi. Will our data
+sources be able to query for new/changed data records (even when they
+are not being explicitly requested)? Can the data sources handle/permit
+full data export?
