@@ -8,3 +8,9 @@ have the capability to push data changes through nifi. Will our data
 sources be able to query for new/changed data records (even when they
 are not being explicitly requested)? Can the data sources handle/permit
 full data export?
+
+3. How easy to make our own processor?
+
+4. Can we have processors that run SPARQL operations directly in a triplestore, one chaining to another, without serializing and deserializing between them?
+
+5. Resource intensive?
