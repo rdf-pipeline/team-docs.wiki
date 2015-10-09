@@ -34,6 +34,6 @@ To de-risk, we could implement in stages:
 
 3. We could force users to specify filter rules for data subsets from the sources.  Leave upstream parameter passing until later.   
 
-4. Pass parameters upstream using a parallel sequence of processors going the opposite direction.
+4. Pass parameters upstream using a parallel sequence of processors going the opposite direction.  This would allow users to specify the filter rules in terms of the final normalized data model rather than the source data models.
 
 
