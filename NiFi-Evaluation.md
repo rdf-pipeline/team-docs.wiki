@@ -21,3 +21,4 @@ full data export?
 
 8. Can we use NiFi to accomplish caching?   Need to define a shim processor to do caching between processors?
 
+9. How would we align with EC6 / node.js if using NiFi?
