@@ -28,6 +28,7 @@ full data export?
 
 To de-risk:
 
-1. We could implement only push.
+1. We could implement only push.  Leave pull (or lazy processing) until later.
 
-2. We could force users to specify filter rules for data subsets from the sources.
+2. We could force users to specify filter rules for data subsets from the sources.  Leave upstream parameter passing until later.
+
