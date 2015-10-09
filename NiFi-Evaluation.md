@@ -22,3 +22,12 @@ full data export?
 8. Can we use NiFi to accomplish caching?   Need to define a shim processor to do caching between processors?
 
 9. How would we align with EC6 / node.js if using NiFi?
+
+
+## Thoughts on strategy
+
+To de-risk:
+
+1. We could implement only push.
+
+2. We could force users to specify filter rules for data subsets from the sources.
