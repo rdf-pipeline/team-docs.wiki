@@ -11,7 +11,7 @@ full data export?
 
 3. How easy to make our own processor?
 
-4. Can we have processors that run SPARQL operations directly in a triplestore, one chaining to another, without serializing and deserializing between them?  Mimic test 0035.
+4. Can we have processors that run SPARQL operations directly in a triplestore, one chaining to another, without serializing and deserializing between them?  Mimic test 0035.  http://www.nifi.rocks/apache-nifi-processors/#PutSQL
 
 5. Resource intensive?
 
