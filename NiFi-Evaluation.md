@@ -26,10 +26,12 @@ full data export?
 
 ## Thoughts on strategy
 
-To de-risk:
+To de-risk, we could implement in stages:
 
 1. We could implement only push.  Leave pull (or lazy processing) until later.
 
-2. We could force users to specify filter rules for data subsets from the sources.  Leave upstream parameter passing until later.   Or pass parameters upstream using a parallel sequence of processors going the opposite direction.
+2. We could force users to specify filter rules for data subsets from the sources.  Leave upstream parameter passing until later.   
+
+3. Pass parameters upstream using a parallel sequence of processors going the opposite direction.
 
 
