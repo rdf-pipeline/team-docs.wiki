@@ -16,3 +16,6 @@ full data export?
 5. Resource intensive?
 
 6. Can NiFi do dependency-driven processor invocation?
+
+7. What happens if NiFi processors are on different servers?  What gets serialized/deserialized and how?
+
