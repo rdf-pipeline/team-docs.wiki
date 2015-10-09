@@ -14,3 +14,5 @@ full data export?
 4. Can we have processors that run SPARQL operations directly in a triplestore, one chaining to another, without serializing and deserializing between them?  Mimic test 0035.
 
 5. Resource intensive?
+
+6. Can NiFi do dependency-driven processor invocation?
