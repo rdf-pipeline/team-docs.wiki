@@ -19,3 +19,5 @@ full data export?
 
 7. What happens if NiFi processors are on different servers?  What gets serialized/deserialized and how?
 
+8. Can we use NiFi to accomplish caching?   Need to define a shim processor to do caching between processors?
+
