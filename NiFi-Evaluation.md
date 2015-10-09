@@ -30,8 +30,10 @@ To de-risk, we could implement in stages:
 
 1. We could implement only push.  Leave pull (or lazy processing) until later.
 
-2. We could force users to specify filter rules for data subsets from the sources.  Leave upstream parameter passing until later.   
+2. Write a shim processor that keeps track of whether the source input has changed and which records have changed.
 
-3. Pass parameters upstream using a parallel sequence of processors going the opposite direction.
+3. We could force users to specify filter rules for data subsets from the sources.  Leave upstream parameter passing until later.   
+
+4. Pass parameters upstream using a parallel sequence of processors going the opposite direction.
 
 
